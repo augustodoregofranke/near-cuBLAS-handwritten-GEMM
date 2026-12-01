@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "ms-vscode.cpptools",
+        "nvidia.nsight-vscode-edition",
+        "pkief.material-icon-theme",
+        "ms-vscode.cmake-tools"
+    ]
+}
