@@ -1,19 +1,16 @@
 {
     "configurations": [
         {
-            "name": "Mac (CUDA Stubs for IntelliSense)",
+            "name": "Mac (No Local GPU — CUDA IntelliSense Stubs)",
             "includePath": [
                 "${workspaceFolder}/**",
-                "${workspaceFolder}/src",
-                "${workspaceFolder}/src/kernels",
                 "${workspaceFolder}/.vscode/cuda_stubs"
             ],
             "forcedInclude": [
                 "${workspaceFolder}/.vscode/cuda_stubs/cuda_intellisense.h"
             ],
             "defines": [
-                "__CUDACC__",
-                "__CUDA_ARCH__=860"
+                "__CUDACC__"
             ],
             "macFrameworkPath": [
                 "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks"
@@ -22,20 +19,6 @@
             "cStandard": "c17",
             "cppStandard": "c++17",
             "intelliSenseMode": "macos-clang-arm64"
-        },
-        {
-            "name": "Linux (Native CUDA Toolkit)",
-            "includePath": [
-                "${workspaceFolder}/**",
-                "/usr/local/cuda/include"
-            ],
-            "defines": [
-                "__CUDACC__"
-            ],
-            "compilerPath": "/usr/local/cuda/bin/nvcc",
-            "cStandard": "c17",
-            "cppStandard": "c++17",
-            "intelliSenseMode": "linux-gcc-x64"
         }
     ],
     "version": 4
